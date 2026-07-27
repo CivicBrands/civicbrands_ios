@@ -1,0 +1,7 @@
+Target dependency graph (6 targets)
+Target 'MyApp' in project 'Untitled Project' (no dependencies)
+Target 'MyApp' in project 'Untitled Project' (no dependencies)
+Target 'MyApp' in project 'Untitled Project' (no dependencies)
+Target 'MyApp' in project 'Untitled Project' (no dependencies)
+Target 'MyApp' in project 'Untitled Project' (no dependencies)
+Target 'MyApp' in project 'Untitled Project' (no dependencies)

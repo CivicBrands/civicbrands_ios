@@ -1,0 +1,13 @@
+{
+  "" : {
+    "dependencies" : "/Users/bjl/Library/Developer/Xcode/UntitledProjects/Untitled Project/DerivedData/Untitled Project/Index.noindex/Build/Intermediates.noindex/Untitled Project.build/Debug-xrsimulator/MyApp.build/Objects-normal/arm64/MyApp-primary.d",
+    "diagnostics" : "/Users/bjl/Library/Developer/Xcode/UntitledProjects/Untitled Project/DerivedData/Untitled Project/Index.noindex/Build/Intermediates.noindex/Untitled Project.build/Debug-xrsimulator/MyApp.build/Objects-normal/arm64/MyApp-primary.dia",
+    "emit-module-dependencies" : "/Users/bjl/Library/Developer/Xcode/UntitledProjects/Untitled Project/DerivedData/Untitled Project/Index.noindex/Build/Intermediates.noindex/Untitled Project.build/Debug-xrsimulator/MyApp.build/Objects-normal/arm64/MyApp-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/bjl/Library/Developer/Xcode/UntitledProjects/Untitled Project/DerivedData/Untitled Project/Index.noindex/Build/Intermediates.noindex/Untitled Project.build/Debug-xrsimulator/MyApp.build/Objects-normal/arm64/MyApp-primary-emit-module.dia",
+    "pch" : "/Users/bjl/Library/Developer/Xcode/UntitledProjects/Untitled Project/DerivedData/Untitled Project/Index.noindex/Build/Intermediates.noindex/Untitled Project.build/Debug-xrsimulator/MyApp.build/Objects-normal/arm64/MyApp-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/bjl/Library/Developer/Xcode/UntitledProjects/Untitled Project/DerivedData/Untitled Project/Index.noindex/Build/Intermediates.noindex/Untitled Project.build/Debug-xrsimulator/MyApp.build/Objects-normal/arm64/MyApp-primary.swiftdeps"
+  },
+  "/Users/bjl/Library/Developer/Xcode/UntitledProjects/Untitled Project/MyApp/ContentView.swift" : {
+
+  }
+}
